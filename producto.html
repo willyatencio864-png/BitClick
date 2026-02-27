@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Detalle de producto | BitClick</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="profile.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar">
+    <a href="index.html" class="logo" style="text-decoration:none;">BitClick</a>
+    <div class="nav-actions">
+        <a href="index.html" class="view-btn" style="min-width:160px;">Volver a productos</a>
+        <a class="login-btn" id="loginLink" href="Untitled-1.html">Iniciar Sesion</a>
+        <div id="profileDropdown" class="profile-dropdown profile-dropdown-hidden" aria-hidden="true">
+            <button id="profileToggle" class="profile-toggle" type="button" aria-expanded="false">
+                <img id="profileAvatar" src="https://via.placeholder.com/40" alt="Perfil" class="profile-avatar">
+            </button>
+            <div class="profile-menu" role="menu">
+                <div class="profile-header">
+                    <img id="profileAvatarLarge" src="https://via.placeholder.com/50" alt="Avatar" class="profile-avatar-large">
+                    <div class="profile-info">
+                        <p class="profile-name" id="dropdownName">Usuario</p>
+                        <p class="profile-role" id="profileRole">Comprador</p>
+                    </div>
+                </div>
+                <div class="profile-divider"></div>
+                <a href="#" class="menu-item">Mi Perfil</a>
+                <a href="#" class="menu-item">Mis Compras</a>
+                <a href="#" class="menu-item" id="sellerToggle">Cambiar a Vendedor</a>
+                <div class="profile-divider"></div>
+                <a href="#" class="menu-item logout-item" id="logoutDropdown">Cerrar Sesión</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<main id="productDetail" class="detail-wrap"></main>
+
+<script src="producto.js"></script>
+<script src="profile-dropdown.js"></script>
+</body>
+</html>

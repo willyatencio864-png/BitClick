@@ -1,0 +1,48 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carrito</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="profile.css">
+</head>
+<body>
+<nav class="navbar">
+	<div class="logo">BitClick</div>
+	<div class="nav-actions">
+		<a href="index.html">Volver a productos</a>
+		<a class="login-btn" id="loginLink" href="Untitled-1.html">Iniciar Sesion</a>
+		<div id="profileDropdown" class="profile-dropdown profile-dropdown-hidden" aria-hidden="true">
+			<button id="profileToggle" class="profile-toggle" type="button">
+				<img id="profileAvatar" src="https://via.placeholder.com/40" alt="Perfil" class="profile-avatar">
+			</button>
+			<div class="profile-menu" role="menu">
+				<div class="profile-header">
+					<img id="profileAvatarLarge" src="https://via.placeholder.com/50" alt="Avatar" class="profile-avatar-large">
+					<div class="profile-info">
+						<p class="profile-name" id="dropdownName">Usuario</p>
+						<p class="profile-role" id="profileRole">Comprador</p>
+					</div>
+				</div>
+				<div class="profile-divider"></div>
+				<a href="#" class="menu-item">Mi Perfil</a>
+				<a href="#" class="menu-item">Mis Compras</a>
+				<a href="#" class="menu-item" id="sellerToggle">Cambiar a Vendedor</a>
+				<div class="profile-divider"></div>
+				<a href="#" class="menu-item logout-item" id="logoutDropdown">Cerrar Sesión</a>
+			</div>
+		</div>
+	</div>
+</nav>
+
+<main>
+<h1>Carrito</h1>
+<p><a href="index.html">Volver a productos</a></p>
+<p><a href="pago.html">Ir a pago</a></p>
+</main>
+
+<script src="script.js"></script>
+<script src="profile-dropdown.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In / Sign Up</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div class="space-bg"></div>
+
+<div class="container" id="container">
+
+  <div class="form-container sign-up-container">
+    <form action="#" id="form-registro">
+      <h1>Crear Cuenta</h1>
+
+      <input type="text" id="nombre" name="nombre" placeholder="Nombre y Apellido" required>
+
+      <select name="tipo_documento" required>
+        <option value="">Tipo de Documento</option>
+        <option value="ti">TI</option>
+        <option value="cc">CC</option>
+        <option value="te">TE</option>
+        <option value="ce">CE</option>
+        <option value="pasaporte">PAS</option>
+      </select>
+
+      <input
+        type="text"
+        name="numero_documento"
+        placeholder="Numero de Documento"
+        maxlength="10"
+        pattern="[0-9]{1,10}"
+        inputmode="numeric"
+        required
+      >
+
+      <input type="email" name="email" placeholder="Correo Electronico" required>
+
+      <div class="phone-group">
+        <select class="prefix" name="prefijo_telefono" required>
+          <option value="+57">+57</option>
+          <option value="+52">+52</option>
+          <option value="+54">+54</option>
+          <option value="+34">+34</option>
+        </select>
+
+        <input
+          name="telefono"
+          type="text"
+          placeholder="Numero de Celular"
+          maxlength="10"
+          pattern="[0-9]{7,10}"
+          inputmode="numeric"
+          required
+        >
+      </div>
+
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Crear Contrasena"
+        minlength="8"
+        pattern="(?=.*[A-Z])(?=.*[0-9]).{8,}"
+        title="Debe tener minimo 8 caracteres, una mayuscula y un numero"
+        required
+      >
+
+      <button type="submit">Crear Cuenta</button>
+    </form>
+  </div>
+
+  <div class="form-container sign-in-container">
+    <form action="#" id="form-login">
+      <h1>Iniciar Sesion</h1>
+      <div class="social-container">
+        <a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social"><i class="fab fa-google"></i></a>
+        <a href="#" class="social"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <span>o usa tu cuenta</span>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <a href="#">Olvidaste tu contrasena</a>
+      <button type="submit">Ingresar</button>
+    </form>
+  </div>
+
+  <div class="overlay-container">
+    <div class="overlay">
+      <div class="overlay-panel overlay-left">
+        <h1>Welcome Back!</h1>
+        <p>Registrate y comienza a comprar</p>
+        <button class="ghost" id="signIn" type="button">Iniciar Sesion</button>
+      </div>
+      <div class="overlay-panel overlay-right">
+        <h2>BitClick</h2>
+        <h1>Bienvenidos</h1>
+        <p>Registra tu informacion y disfruta de una experiencia segura</p>
+        <button class="ghost" id="signUp" type="button">Crear Cuenta</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>

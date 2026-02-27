@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BitClick</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="profile.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">BitClick</div>
+
+    <div class="astronaut-wrap" aria-hidden="true">
+        <div class="astronaut">
+            <div class="astro-helmet"></div>
+            <div class="astro-body"></div>
+            <div class="astro-arm astro-arm-left"></div>
+            <div class="astro-arm astro-arm-right"></div>
+            <div class="astro-leg astro-leg-left"></div>
+            <div class="astro-leg astro-leg-right"></div>
+            <div class="astro-pack"></div>
+        </div>
+        <span class="astro-star star-a"></span>
+        <span class="astro-star star-b"></span>
+        <span class="astro-star star-c"></span>
+    </div>
+
+    <div class="nav-actions">
+        <a href="carrito.html"><span aria-hidden="true">&#128722;</span> <span id="cartCount">0</span></a>
+
+        <a class="login-btn" id="loginLink" href="Untitled-1.html">Iniciar Sesion</a>
+
+        <div id="profileDropdown" class="profile-dropdown profile-dropdown-hidden" aria-hidden="true">
+            <button id="profileToggle" class="profile-toggle" type="button" aria-expanded="false">
+                <img id="profileAvatar" src="https://via.placeholder.com/40" alt="Perfil" class="profile-avatar">
+            </button>
+            <div class="profile-menu" role="menu">
+                <div class="profile-header">
+                    <img id="profileAvatarLarge" src="https://via.placeholder.com/50" alt="Avatar" class="profile-avatar-large">
+                    <div class="profile-info">
+                        <p class="profile-name" id="dropdownName">Usuario</p>
+                        <p class="profile-role" id="profileRole">Comprador</p>
+                    </div>
+                </div>
+                <div class="profile-divider"></div>
+                <a href="#" class="menu-item">Mi Perfil</a>
+                <a href="#" class="menu-item">Mis Compras</a>
+                <a href="#" class="menu-item" id="sellerToggle">Cambiar a Vendedor</a>
+                <div class="profile-divider"></div>
+                <a href="#" class="menu-item logout-item" id="logoutDropdown">Cerrar Sesión</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <h1>Compra y Vende <span>Tech</span></h1>
+    <p>Encuentra equipos sin perder tiempo: busca, filtra y abre la ficha del producto que te interesa.</p>
+    <input id="searchInput" class="search-box" type="search" placeholder="Buscar por producto o marca..." aria-label="Buscar productos">
+</header>
+
+<section class="filters" aria-label="Filtros de productos">
+    <div class="filter-top">
+        <h2>Filtros rapidos</h2>
+        <button id="clearFilters" class="ghost-btn" type="button">Limpiar filtros</button>
+    </div>
+
+    <div class="filter-main">
+        <div class="quick-filters">
+            <button class="active" data-category="all" type="button">Todos</button>
+            <button data-category="computadoras" type="button">Computadoras</button>
+            <button data-category="celulares" type="button">Celulares</button>
+            <button id="specialOffersBtn" data-offers="true" type="button">Ofertas especiales</button>
+        </div>
+
+        <div class="filter-controls">
+            <label>
+                Marca
+                <select id="brandSelect">
+                    <option value="">Todas</option>
+                    <option value="ASUS">ASUS</option>
+                    <option value="Apple">Apple</option>
+                    <option value="Dell">Dell</option>
+                    <option value="Google">Google</option>
+                    <option value="HP">HP</option>
+                    <option value="Lenovo">Lenovo</option>
+                    <option value="Motorola">Motorola</option>
+                    <option value="Samsung">Samsung</option>
+                    <option value="Xiaomi">Xiaomi</option>
+                </select>
+            </label>
+
+            <label>
+                Orden
+                <select id="sortSelect">
+                    <option value="none">Relevancia</option>
+                    <option value="asc">Precio: menor a mayor</option>
+                    <option value="desc">Precio: mayor a menor</option>
+                </select>
+            </label>
+        </div>
+    </div>
+</section>
+
+<p class="results" id="resultsCount">0 productos encontrados</p>
+<div id="offersNotice" class="offers-notice" hidden>
+    <span>Modo ofertas activado</span>
+    <button id="exitOffersBtn" type="button">Volver</button>
+</div>
+
+<section class="products" id="productContainer"></section>
+
+<script src="script.js"></script>
+<script src="profile-dropdown.js"></script>
+</body>
+</html>
+
+
